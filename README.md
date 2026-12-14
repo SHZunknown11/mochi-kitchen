@@ -1,8 +1,15 @@
 # Mochi Kitchen
 
+[![CI](https://github.com/SHZunknown11/mochi-kitchen/actions/workflows/ci.yml/badge.svg)](https://github.com/SHZunknown11/mochi-kitchen/actions/workflows/ci.yml)
+[![Live demo](https://img.shields.io/badge/live%20demo-online-2ea44f)](https://mochi-kitchen.mochi-kitchen.workers.dev)
+
 A cute, Korean/Japanese-illustrated **AI recipe finder**. Describe a craving ("something spicy with tofu and kimchi, vegan, under 500 calories"), list what is in your fridge, or just set your diet, and Mochi the rice-ball cat finds recipes, builds shopping lists, tracks your pantry and plans your week.
 
 Built as a Full Stack Development II project (Node.js, Express, Sequelize, SQLite/MySQL, vanilla JS).
+
+**Try it:** https://mochi-kitchen.mochi-kitchen.workers.dev
+
+![Searching "cozy japanese dinner" on the live app: Mochi picks out the cuisine and meal type and lists matching recipes](docs/screenshots/search.png)
 
 ## Features
 
